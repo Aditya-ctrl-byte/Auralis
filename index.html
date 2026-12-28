@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li class="brand"><img src="music_logo.png" alt="Auralis">Auralis</li>
+       </nav>
+       <div class="container">
+        <div class="song-list">
+             <h1>Trending on Auralis</h1>
+        <div class="songitemContainer">
+            <div class="songitem">
+                <img src="1.jpg" alt="1">
+                <span class="songName">Thaat (STUDIO VERSION) | BABBAR</span>
+                <span class="songlistplay"><span class="timestamp">02:33 <i id="0" class="far songItemPlay fa-play-circle"></i></span></span>
+            </div>
+             <div class="songitem">
+                <img src="2.jpg" alt="1">
+                <span class="songName">Deewane-(Official Video ) Navaan Sandhu</span>
+                <span class="songlistplay"><span class="timestamp">03:36 <i id="1" class="far songItemPlay fa-play-circle"></i></span></span>
+            </div>
+             <div class="songitem">
+                <img src="3.jpg" alt="1">
+                <span class="songName">Perfect-Ed Sheeran </span>
+                <span class="songlistplay"><span class="timestamp">04:23 <i id="2" class="far songItemPlay fa-play-circle"></i></span></span>
+            </div>
+
+             <div class="songitem">
+                <img src="4.jpg" alt="1">
+                <span class="songName">For a Reason (Official Video) Karan Aujla</span>
+                <span class="songlistplay"><span class="timestamp">03:08 <i id="3" class="far songItemPlay fa-play-circle"></i></span></span>
+            </div>
+             <div class="songitem">
+                <img src="5.jpg" alt="1">
+                    <span class="songName">Mi Amor- SHARN | MEET </span>
+                    <span class="songlistplay"><span class="timestamp">03:45<i id="4" class="far songItemPlay fa-play-circle"></i></span></span>
+            </div>
+             <div class="songitem">
+                <img src="6.jpg" alt="1">
+                 <span class="songName">Midnight Call (Official Video) - Harkirat Sangha</span>
+                 <span class="songlistplay"><span class="timestamp">02:42 <i id="5" class="far songItemPlay fa-play-circle"></i></span></span>
+            </div>
+             <div class="songitem">
+                <img src="7.jpg" alt="1">
+                 <span class="songName">Noormahal-Chani Nattan, Inderpal Moga </span>
+                 <span class="songlistplay"><span class="timestamp">02:42 <i id="6" class="far songItemPlay fa-play-circle"></i></span></span>
+            </div>
+            <div class="songitem">
+                <img src="8.jpg" alt="1">
+                 <span class="songName">Paisa-(Official Music Video) Duryodhan Rana</span>
+                 <span class="songlistplay"><span class="timestamp">03:02 <i id="7" class="far songItemPlay fa-play-circle"></i></span></span>
+            </div>
+             <div class="songitem">
+                <img src="9.jpg" alt="1">
+                <span class="songName">Safar (Official Video) Juss x MixSingh</span>
+                <span class="songlistplay"><span class="timestamp">03:15 <i id="8" class="far songItemPlay fa-play-circle"></i></span></span>
+            </div>
+        </div>
+       </div>
+            <div class="songbanner">
+        </div>
+       </div>
+       <div class="bottom">
+            <input type="range" name="range" id="myProgressBar" min="0" max="100">
+            <div class="time-info" style="display:flex; justify-content:space-between; width:80vw; font-size:12px; margin-top:6px;">
+    <span id="currentTimeText">0:00</span>
+    <span id="durationTimeText">0:00</span>
+</div>
+        <div class="icons">
+            <i class="fas fa-3x fa-step-backward" id="previous"></i>
+               <i class="far fa-3x fa-play-circle" id="masterPlay"></i>
+                  <i class="fas fa-3x fa-step-forward" id="next"></i> 
+             </div>
+             <div class="songinfo">
+                <img src="gif.gif" width="52px" alt="Playing" id="Play"> <span id="masterSongName">Thaat (STUDIO VERSION) | BABBAR</span>
+             </div>
+       </div>
+       <script src="script.js"></script>
+</body>
+</html>
